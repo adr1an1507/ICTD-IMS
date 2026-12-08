@@ -64,23 +64,16 @@ public class AccountStorage {
     public static final String ROLE_OFFICE_HEAD = "Office Head";
 
     // List of all roles (handy for a dropdown box in the Admin Dashboard)
-    public static final String[] ROLES = {
-            ROLE_SECRETARY, ROLE_TECHNICIAN, ROLE_READS_SCHOLAR, ROLE_OFFICE_HEAD
-    };
+    public static final String[] ROLES = {ROLE_SECRETARY, ROLE_TECHNICIAN, ROLE_READS_SCHOLAR, ROLE_OFFICE_HEAD};
 
-    // ------------------------------------------------------------------
     // Settings
-    // ------------------------------------------------------------------
     private static final String DEFAULT_FILE_PATH = "data/accounts.txt";
     private static final String RESERVED_USERNAME = "admin"; // used by the default admin
     private static final int MIN_PASSWORD_LENGTH = 6;
     private static final int SALT_LENGTH = 16;               // bytes
 
     // First lines of the file (lines starting with # are ignored when reading)
-    private static final String[] FILE_HEADER = {
-            "# ICTD IMS accounts file. Do not edit by hand.",
-            "# Format: fullName|username|role|salt|passwordHash"
-    };
+    private static final String[] FILE_HEADER = {"# ICTD IMS accounts file. Do not edit by hand.", "# Format: fullName|username|role|salt|passwordHash"};
 
     // The accounts file
     private final Path filePath;

@@ -1,3 +1,4 @@
 # ICTD IMS READS attendance. Do not edit by hand.
 # Format: username|spn|firstName|lastName|date|morningIn|morningOut
 READS01|V65772846N|Adrian T.|Millarez|2026-10-13|12:41 PM|12:41 PM
+READS|V65772486N|Sample|User|2026-12-06|07:08 PM|07:08 PM

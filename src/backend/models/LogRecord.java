@@ -25,7 +25,7 @@ public class LogRecord {
         return status;
     }
 
-    /** Value of the field at this position. */
+    // Value of the field at this position.
     public String getValue(int index) {
         return values[index];
     }

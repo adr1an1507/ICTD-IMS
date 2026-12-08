@@ -43,15 +43,13 @@ public class AttendanceStorage {
     private static final DateTimeFormatter TIME_FORMAT =
             DateTimeFormatter.ofPattern("hh:mm a", Locale.ENGLISH);
 
-    private static final String[] FILE_HEADER = {
-            "# ICTD IMS READS attendance. Do not edit by hand.",
-            "# Format: username|spn|firstName|lastName|date|morningIn|morningOut"
-    };
+    private static final String[] FILE_HEADER = {"# ICTD IMS READS attendance. Do not edit by hand.", "# Format: username|spn|firstName|lastName|date|morningIn|morningOut"};
 
     // ==================================================================
     // Record (one day of attendance for one scholar)
     // ==================================================================
     public static class Record {
+
         private final String username;
         private final String spn;
         private final String firstName;
@@ -60,8 +58,7 @@ public class AttendanceStorage {
         private final String morningIn;
         private final String morningOut;
 
-        private Record(String username, String spn, String firstName, String lastName,
-                       String date, String morningIn, String morningOut) {
+        private Record(String username, String spn, String firstName, String lastName, String date, String morningIn, String morningOut) {
             this.username = username;
             this.spn = spn;
             this.firstName = firstName;
@@ -85,12 +82,12 @@ public class AttendanceStorage {
     // The hash table that holds all records (key = username + "|" + date)
     private HashTable<Record> records = new HashTable<>();
 
-    /** Opens the attendance file (creates it if missing) and loads the records. */
+    // Opens the attendance file (creates it if missing) and loads the records.
     public AttendanceStorage() throws IOException {
         this(DEFAULT_FILE_PATH);
     }
 
-    /** Same as above, but uses a file path of your choice (useful for testing). */
+    // Same as above, but uses a file path of your choice (useful for testing).
     public AttendanceStorage(String path) throws IOException {
         this.filePath = Paths.get(path);
         createFileIfMissing();

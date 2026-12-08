@@ -1,0 +1,6 @@
+# ICTD IMS Outgoing Equipment Logs. Do not edit by hand.
+# Format: id|status|Date|Department/Office|End-user|Equipment Name|Equipment Model|Serial Number|Inclusions|Received by
+1|Pending|2026-10-13|Registrar|Ana|A||||Ben
+2|Pending|2026-10-13|Registrar|Ana|B||||Ben
+3|Pending|2026-10-13|Registrar|Ana|C||||Ben
+4|Pending|2026-10-13|Registrar|Ana|E||||Ben

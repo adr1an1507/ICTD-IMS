@@ -1,0 +1,3 @@
+# ICTD IMS Borrow Equipment Logs. Do not edit by hand.
+# Format: id|status|Date Borrowed|Borrower|Department/Office|Equipment Name|Serial Number|Due Date|Released by
+1|Borrowed|2026-10-13|x1|x2|x3|x4|2026-10-13|x6

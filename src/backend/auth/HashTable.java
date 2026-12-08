@@ -26,11 +26,7 @@ public class HashTable<V> {
         V value;
         Node<V> next;
 
-        Node(String key, V value, Node<V> next) {
-            this.key = key;
-            this.value = value;
-            this.next = next;
-        }
+        Node(String key, V value, Node<V> next) {this.key = key; this.value = value; this.next = next;}
     }
 
     private static final int START_SIZE = 16;
@@ -39,9 +35,7 @@ public class HashTable<V> {
     private Node<V>[] buckets;
     private int size = 0;
 
-    public HashTable() {
-        buckets = newBuckets(START_SIZE);
-    }
+    public HashTable() {buckets = newBuckets(START_SIZE);}
 
     @SuppressWarnings("unchecked")
     private Node<V>[] newBuckets(int length) {
@@ -53,7 +47,7 @@ public class HashTable<V> {
         return (key.hashCode() & 0x7fffffff) % length;
     }
 
-    /** Adds a value. If the key already exists, its value is replaced. */
+    // Adds a value. If the key already exists, its value is replaced.
     public void put(String key, V value) {
         int index = indexFor(key, buckets.length);
 
@@ -84,7 +78,7 @@ public class HashTable<V> {
         return null;
     }
 
-    /** Returns true if the key exists. */
+    // Returns true if the key exists.
     public boolean containsKey(String key) {
         int index = indexFor(key, buckets.length);
 

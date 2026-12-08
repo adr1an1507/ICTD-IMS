@@ -1,0 +1,4 @@
+# ICTD IMS READS attendance. Do not edit by hand.
+# Format: username|spn|firstName|lastName|date|morningIn|morningOut
+ben|SPN-2|Ben|Lim|2026-12-01|07:39 PM|
+ana|SPN-1|Ana|Cruz|2026-12-01|07:39 PM|07:39 PM

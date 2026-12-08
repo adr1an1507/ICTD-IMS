@@ -15,50 +15,32 @@ package backend.models;
 
 public enum LogType {
 
-    INCOMING_EQUIPMENT("Incoming Equipment Logs", "incoming_equipment",
-            Fields.EQUIPMENT, Fields.EQUIPMENT_OPTIONAL,
-            "Pending", "Done", "Done"),
+    INCOMING_EQUIPMENT("Incoming Equipment Logs", "incoming_equipment", Fields.EQUIPMENT, Fields.EQUIPMENT_OPTIONAL, "Pending", "Done", "Done"),
 
-    OUTGOING_EQUIPMENT("Outgoing Equipment Logs", "outgoing_equipment",
-            Fields.EQUIPMENT, Fields.EQUIPMENT_OPTIONAL,
-            "Pending", "Done", "Done"),
+    OUTGOING_EQUIPMENT("Outgoing Equipment Logs", "outgoing_equipment", Fields.EQUIPMENT, Fields.EQUIPMENT_OPTIONAL, "Pending", "Done", "Done"),
 
-    INCOMING_COMMUNICATION("Incoming Communication Logs", "incoming_communication",
-            Fields.COMMUNICATION, Fields.NONE,
-            "Pending", "Done", "Done"),
+    INCOMING_COMMUNICATION("Incoming Communication Logs", "incoming_communication", Fields.COMMUNICATION, Fields.NONE, "Pending", "Done", "Done"),
 
-    OUTGOING_COMMUNICATION("Outgoing Communication Logs", "outgoing_communication",
-            Fields.COMMUNICATION, Fields.NONE,
-            "Pending", "Done", "Done"),
+    OUTGOING_COMMUNICATION("Outgoing Communication Logs", "outgoing_communication", Fields.COMMUNICATION, Fields.NONE, "Pending", "Done", "Done"),
 
-    BORROW_EQUIPMENT("Borrow Equipment Logs", "borrow_equipment",
-            Fields.BORROW, Fields.BORROW_OPTIONAL,
-            "Borrowed", "Returned", "Mark Returned"),
+    BORROW_EQUIPMENT("Borrow Equipment Logs", "borrow_equipment", Fields.BORROW, Fields.BORROW_OPTIONAL, "Borrowed", "Returned", "Mark Returned"),
 
-    EQUIPMENT_REQUEST("Equipment Request Logs", "equipment_request",
-            Fields.REQUEST, Fields.NONE,
-            "Pending", "Done", "Done");
+    EQUIPMENT_REQUEST("Equipment Request Logs", "equipment_request", Fields.REQUEST, Fields.NONE, "Pending", "Done", "Done");
 
     // The field lists (kept in a small class so the constants above can use them)
     private static class Fields {
         static final String[] NONE = {};
 
-        static final String[] EQUIPMENT = {
-                "Date", "Department/Office", "End-user", "Equipment Name",
-                "Equipment Model", "Serial Number", "Inclusions", "Received by"};
-        static final String[] EQUIPMENT_OPTIONAL = {
-                "Equipment Model", "Serial Number", "Inclusions"};
+        static final String[] EQUIPMENT = {"Date", "Department/Office", "End-user", "Equipment Name", "Equipment Model", "Serial Number", "Inclusions", "Received by"};
+        
+        static final String[] EQUIPMENT_OPTIONAL = {"Equipment Model", "Serial Number", "Inclusions"};
 
-        static final String[] COMMUNICATION = {
-                "Date", "Department", "Doc Code", "Description", "Received by"};
+        static final String[] COMMUNICATION = {"Date", "Department", "Doc Code", "Description", "Received by"};
 
-        static final String[] BORROW = {
-                "Date Borrowed", "Borrower", "Department/Office", "Equipment Name",
-                "Serial Number", "Due Date", "Released by"};
+        static final String[] BORROW = {"Date Borrowed", "Borrower", "Department/Office", "Equipment Name", "Serial Number", "Due Date", "Released by"};
         static final String[] BORROW_OPTIONAL = {"Serial Number"};
 
-        static final String[] REQUEST = {
-                "Date", "Requested by", "Department/Office", "Equipment", "Purpose"};
+        static final String[] REQUEST = {"Date", "Requested by", "Department/Office", "Equipment", "Purpose"};
     }
 
     private final String title;
@@ -69,8 +51,7 @@ public enum LogType {
     private final String doneStatus;
     private final String doneButtonLabel;
 
-    LogType(String title, String fileName, String[] fields, String[] optionalFields,
-            String startStatus, String doneStatus, String doneButtonLabel) {
+    LogType(String title, String fileName, String[] fields, String[] optionalFields, String startStatus, String doneStatus, String doneButtonLabel) {
         this.title = title;
         this.fileName = fileName;
         this.fields = fields;
@@ -88,7 +69,7 @@ public enum LogType {
         return fileName;
     }
 
-    /** The field names of one entry (a copy, so the original cannot be changed). */
+    // The field names of one entry (a copy, so the original cannot be changed).
     public String[] getFields() {
         return fields.clone();
     }
@@ -107,7 +88,7 @@ public enum LogType {
         return -1;
     }
 
-    /** True if the field can be left empty. */
+    // True if the field can be left empty.
     public boolean isOptional(String fieldName) {
         for (String optional : optionalFields) {
             if (optional.equals(fieldName)) {
@@ -117,7 +98,7 @@ public enum LogType {
         return false;
     }
 
-    /** True if the field holds a date (its name contains "Date"). */
+    // True if the field holds a date (its name contains "Date"). */
     public boolean isDateField(String fieldName) {
         return fieldName.contains("Date");
     }
