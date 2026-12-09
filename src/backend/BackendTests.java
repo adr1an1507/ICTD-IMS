@@ -6,8 +6,7 @@ import backend.storage.*;
 import java.io.IOException;
 import java.nio.file.*;
 import java.util.*;
- 
-/** Backend tests for ICTD IMS. Run from an empty folder. Prints PASS/FAIL per test. */
+
 public class BackendTests {
     static int pass = 0, fail = 0;
  
