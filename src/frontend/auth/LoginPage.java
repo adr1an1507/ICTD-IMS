@@ -349,7 +349,7 @@ public class LoginPage extends JFrame {
 
             case AccountStorage.ROLE_READS_SCHOLAR:
                 new READSDashboard(account.getFullName(), account.getUsername(), this).setVisible(true);
-                setVisible(false);
+                 setVisible(false);
                 break;
 
             case AccountStorage.ROLE_OFFICE_HEAD:
