@@ -1,7 +1,7 @@
 # ICTD IMS accounts file. Do not edit by hand.
 # Format: fullName|username|role|salt|passwordHash
-Cy Tan|cyt|Office Head|6nHYfcvuzjxuh/ombEvgBQ==|MyW7xxs0MpRzVE7FsVGl7V7J5pnQ5TnbdKqY5+XrL4Y=
 Sample Department Head|DepartmentHead|Office Head|saxNde2okVYBPKmY++ykiA==|SIcNxwbfrg/D919HhmI8iD8P4LiOmKCs7eJtum5Nvo8=
+Juan Dela Cruz|Juan|READS Scholar|Acj3WDkcN6nSooq8lAe50A==|aVnBXhZgV84p09jsdJDDk9DwNULVOQQ5egPi14Tm960=
 Sample User|READS|READS Scholar|3lu5yDSbAxxdrqFzE1b12Q==|llIfjLW1YX1KMDPvgU+aVBfyg7qPAMUpRj9cGcr/cGI=
 Sample Secretary|Secetary|Secretary|7XMOOzT4w5C9KCVsVhWXqg==|kg48WixQjy9c9iBUq14Mmiz8fb2jN3SaXjVFpA4nWQ8=
 Technician 1|Technician|Technician|sk19V27+IP3K48ddkd8cpQ==|j3EHQQl45DLY2/2fhsF1674BxrLxjrF9nMw/iZYtQ+U=
